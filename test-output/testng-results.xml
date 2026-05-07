@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-07T11:52:27 EEST" name="Fruit Shop Suite" finished-at="2026-05-07T11:52:27 EEST" duration-ms="46">
+    <groups>
+    </groups>
+    <test started-at="2026-05-07T11:52:27 EEST" name="Fruit Shop Test" finished-at="2026-05-07T11:52:27 EEST" duration-ms="46">
+      <class name="FruitShop.FruitShopTest">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:FruitShop.FruitShopTest@692f203f]" started-at="2026-05-07T11:52:27 EEST" name="beforeSuite" finished-at="2026-05-07T11:52:27 EEST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method signature="cartShouldContainFourItems()[pri:1, instance:FruitShop.FruitShopTest@692f203f]" started-at="2026-05-07T11:52:27 EEST" name="cartShouldContainFourItems" finished-at="2026-05-07T11:52:27 EEST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartShouldContainFourItems -->
+        <test-method signature="cartShouldNotContainPineapple()[pri:2, instance:FruitShop.FruitShopTest@692f203f]" started-at="2026-05-07T11:52:27 EEST" name="cartShouldNotContainPineapple" finished-at="2026-05-07T11:52:27 EEST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cartShouldNotContainPineapple -->
+        <test-method signature="secondItemShouldBeBanana()[pri:3, instance:FruitShop.FruitShopTest@692f203f]" started-at="2026-05-07T11:52:27 EEST" name="secondItemShouldBeBanana" finished-at="2026-05-07T11:52:27 EEST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- secondItemShouldBeBanana -->
+        <test-method signature="numberOfItemsShouldBecomeFiveAfterAddingMango()[pri:4, instance:FruitShop.FruitShopTest@692f203f]" started-at="2026-05-07T11:52:27 EEST" name="numberOfItemsShouldBecomeFiveAfterAddingMango" finished-at="2026-05-07T11:52:27 EEST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- numberOfItemsShouldBecomeFiveAfterAddingMango -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:FruitShop.FruitShopTest@692f203f]" started-at="2026-05-07T11:52:27 EEST" name="afterSuite" finished-at="2026-05-07T11:52:27 EEST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- FruitShop.FruitShopTest -->
+    </test> <!-- Fruit Shop Test -->
+  </suite> <!-- Fruit Shop Suite -->
+</testng-results>
